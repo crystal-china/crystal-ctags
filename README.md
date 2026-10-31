@@ -37,6 +37,11 @@ $ cd my_project
 $ crystal-ctags --project # create sorted "./tags" for project
 ```
 
+Project mode indexes `src/**/*.cr`, `spec/**/*.cr`, and `lib/**/*.cr`.
+If a file has a syntax error, it is skipped and a warning containing the file,
+line, column, and parser message is printed to STDERR. Tags for the remaining
+valid files are still generated, including when writing tags to STDOUT.
+
 
 --------------------------------------------------------------------------------
 

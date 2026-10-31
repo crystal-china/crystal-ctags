@@ -168,7 +168,12 @@ module CrystalCtags
         visitor = CrystalCtags::CtagsVisitor.new(filename, content)
         parser = Crystal::Parser.new(content)
         parser.filename = filename
-        node = parser.parse
+        begin
+          node = parser.parse
+        rescue ex : Crystal::SyntaxException
+          STDERR.puts "warning: skipping #{filename}:#{ex.line_number}:#{ex.column_number}: #{ex.message}"
+          next
+        end
         node.accept(visitor)
 
         @tags += visitor.tags
@@ -183,7 +188,7 @@ module CrystalCtags
       io << "!_TAG_PROC_CWD\t#{Dir.current}\t//\n"
 
       # Tags
-      @tags.sort_by { |tag| [tag.name, tag.filename] }.uniq!.each {|tag| io << tag << "\n" }
+      @tags.sort_by { |tag| [tag.name, tag.filename] }.uniq!.each { |tag| io << tag << "\n" }
     end
   end
 end

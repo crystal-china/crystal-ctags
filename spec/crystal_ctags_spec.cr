@@ -21,7 +21,7 @@ describe CrystalCtags do
                           "regexpize\tsrc/crystal_ctags.cr\t/^    def regexpize(str : String)$/;\"\td\tline:153\tnamespace:CrystalCtags.CtagsVisitor\tsignature:(str : String)",
                           "relativize\tsrc/crystal_ctags.cr\t/^    def relativize(filename)$/;\"\td\tline:131\tnamespace:CrystalCtags.CtagsVisitor\tsignature:(filename)",
                           "to_s\tsrc/crystal_ctags.cr\t/^    def to_s(io)$/;\"\td\tline:28\tnamespace:CrystalCtags.Tag\tsignature:(io)",
-                          "to_s\tsrc/crystal_ctags.cr\t/^    def to_s(io)$/;\"\td\tline:178\tnamespace:CrystalCtags.Ctags\tsignature:(io)",
+                          "to_s\tsrc/crystal_ctags.cr\t/^    def to_s(io)$/;\"\td\tline:183\tnamespace:CrystalCtags.Ctags\tsignature:(io)",
                           "visit\tsrc/crystal_ctags.cr\t/^    def visit(node : Crystal::ClassDef)$/;\"\td\tline:57\tnamespace:CrystalCtags.CtagsVisitor\tsignature:(node : Crystal::ClassDef)",
                           "visit\tsrc/crystal_ctags.cr\t/^    def visit(node : Crystal::ModuleDef)$/;\"\td\tline:63\tnamespace:CrystalCtags.CtagsVisitor\tsignature:(node : Crystal::ModuleDef)",
                           "visit\tsrc/crystal_ctags.cr\t/^    def visit(node : Crystal::Def)$/;\"\td\tline:69\tnamespace:CrystalCtags.CtagsVisitor\tsignature:(node : Crystal::Def)",
