@@ -90,6 +90,10 @@ else
 
   abort "error: no input files.".colorize(:red), 2 if files.empty?
 
+  if files.any? { |filename| File.directory?(filename) }
+    abort "error: directory input is not supported. Use crystal-ctags --project.".colorize(:red), 2
+  end
+
   if output_specified
     write_to_file(output_path, files)
   else
